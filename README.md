@@ -1,4 +1,22 @@
-# AQI-Analysis-Hyderabad
+# Hyderabad Air Quality Analysis
+
+## Problem
+
+Summarize patterns in Hyderabad air quality and understand how recorded pollutant measurements relate to AQI.
+
+## Approach
+
+Clean the observations, examine AQI distributions, and compare pollutant measures using correlation and exploratory charts.
+
+## Results
+
+The notebook includes AQI category counts and a pollutant correlation heatmap. These are descriptive results from the available data.
+
+![Saved air-quality correlation heatmap from the Hyderabad AQI notebook.](docs/project-output.png)
+
+*Saved air-quality correlation heatmap from the Hyderabad AQI notebook.*
+
+## Project notes
 
 #  Hyderabad Air Quality Analysis 🏙️
 
@@ -180,6 +198,3 @@ So here’s to clearer skies, greener days, and many more student-led data stori
 *From cleaning columns to clearing the air — this was a learning journey worth every line of code!*
 
  Thank you for reading!
-
-
-
